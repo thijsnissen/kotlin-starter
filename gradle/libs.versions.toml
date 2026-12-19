@@ -1,6 +1,6 @@
 [versions]
 semver = "0.1.0-SNAPSHOT"
-dotenv-kotlin = "6.5.1"
+dotenv-kotlin = "6.6.0"
 jib = "3.5.5"
 junit-jupiter = "6.1.3"
 kotlin = "2.5.0"
